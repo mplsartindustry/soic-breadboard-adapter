@@ -488,7 +488,10 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
+    "pinned_footprint_libs": [
+      "MAI_Package_SO",
+      "MAI_Connector_MachinePinHeader_2.54mm"
+    ],
     "pinned_symbol_libs": []
   },
   "meta": {
